@@ -21,19 +21,22 @@ function Home() {
 
         <ul className="navbar-links">
           <li>
-            <a href="#home">Home</a>
+            <a href="home">Home</a>
           </li>
           <li>
-            <a href="#rooms">Rooms</a>
+            <a href="#rooms">Location</a>
           </li>
           <li>
-            <a href="#facilities">Facilities</a>
+            <a href="#Our Premium">Our Premium</a>
           </li>
           <li>
-            <a href="#gallery">Gallery</a>
+            <a href="facilities">Facilities</a>
           </li>
           <li>
-            <a href="#contact">Contact</a>
+            <a href="foodAndRules">Food & rules</a>
+          </li>
+          <li>
+            <a href="contact">Contact</a>
           </li>
         </ul>
 

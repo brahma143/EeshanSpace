@@ -1,0 +1,4 @@
+.page-content {
+  padding-top: 80px; /* 👈 Adjust this to match your navbar's actual height */
+  min-height: 100vh;
+}
