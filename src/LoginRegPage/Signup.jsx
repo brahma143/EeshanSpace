@@ -56,8 +56,7 @@ export default function Signup() {
   };
 
   return (
-    <div className="min-h-screen relative flex items-center justify-center bg-slate-950 overflow-hidden px-4">
-      {/* Magical Background Orbs */}
+<div className="min-h-screen relative flex items-center justify-center bg-slate-950 overflow-hidden px-4 pt-20 pb-10">      {/* Magical Background Orbs */}
       <div className="absolute top-1/4 left-1/4 w-[300px] h-[300px] bg-cyan-600/20 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-indigo-600/20 rounded-full blur-[120px] pointer-events-none" />
 
